@@ -8,7 +8,7 @@ reusable Nix `devShells` and templates.
 use flake github:hxragi/devshells#rust
 ```
 
-available shells: `default`, `rust`, `python`, `java`.
+available shells: `default`, `rust`, `python`, `java`, `go`.
 
 ## custom project (extend a base shell)
 

@@ -46,6 +46,7 @@
         rust = import ./shells/rust.nix { inherit pkgs; };
         python = import ./shells/python.nix { inherit pkgs; };
         java = import ./shells/java.nix { inherit pkgs; };
+        go = import ./shells/go.nix { inherit pkgs; };
       });
 
       templates = {
